@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Motofly | Oficina de Motos em Guarulhos – Mecânica, Peças e Serviços</title>
+  <meta name="description" content="Motofly em Guarulhos: oficina mecânica especializada em motos, venda de peças, revisões, troca de óleo, pneus e freios. Atendimento no Parque das Nações. Agende já!" />
+  <meta name="keywords" content="oficina de moto Guarulhos, mecânico moto Guarulhos, peças para moto Guarulhos, revisão moto Guarulhos, troca óleo moto Guarulhos, Motofly, moto elétrica Guarulhos, conserto moto Parque das Nações" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Motofly | Oficina de Motos em Guarulhos" />
+  <meta property="og:description" content="Mecânica especializada, peças, revisões e manutenção de motos em Guarulhos/SP. Atendimento de qualidade no Parque das Nações." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ── Variables ───────────────────────────────────────────────── */
+    :root {
+      --black:   #0a0a0a;
+      --dark:    #f4f7ff;
+      --card:    #ffffff;
+      --border:  #dce6ff;
+      --gray:    #6b7a99;
+      --light:   #e8f0ff;
+      --white:   #ffffff;
+      --orange:  #1a6bff;
+      --orange2: #4d8fff;
+      --green:   #25D366;
+    }
+
+    /* ── Reset ───────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: 'Barlow', sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ── Utilities ───────────────────────────────────────────────── */
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 100px 0; }
+    .section--alt { background: var(--dark); color: #0d1a3a; }
+    .section--alt .section-sub { color: #4a5a7a; }
+    .section--alt .service-card { background: #ffffff; border-color: #dce6ff; color: #0d1a3a; }
+    .section--alt .service-card:hover { background: #f0f5ff; }
+    .section--alt .service-card__desc { color: #4a5a7a; }
+    .section--alt .service-card__num { color: var(--orange); }
+    .section--alt .service-card__title { color: #0d1a3a; }
+    .section--alt .service-tag { border-color: #c5d5f5; color: #4a5a7a; }
+    .section--alt .services__grid { border-color: #dce6ff; }
+    .section--alt .review-card { background: #ffffff; border-color: #dce6ff; }
+    .section--alt .review-card__text { color: #3a4a6a; }
+    .section--alt .review-card__name { color: #0d1a3a; }
+    .section--alt .review-card__date { color: #7a8aaa; }
+    .section--alt .reviews__count { color: #4a5a7a; }
+    .section--alt .faq__question { color: #0d1a3a; }
+    .section--alt .faq__answer p { color: #4a5a7a; }
+    .section--alt .faq__item { border-color: #dce6ff; }
+    .section--alt .faq__icon { border-color: #c5d5f5; color: #4a5a7a; }
+    .section--alt h2.section-title { color: #0d1a3a; }
+    .section--alt .tag { color: var(--orange); }
+    .tag {
+      display: inline-block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 16px;
+    }
+    .tag::before { content: '— '; }
+    h2.section-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(36px, 5vw, 56px);
+      font-weight: 900;
+      line-height: 1;
+      text-transform: uppercase;
+      letter-spacing: -.01em;
+    }
+    h2.section-title span { color: var(--orange); }
+    .section-sub {
+      color: var(--gray);
+      font-weight: 300;
+      font-size: 17px;
+      margin-top: 12px;
+      max-width: 560px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 14px 28px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      transition: transform .2s, box-shadow .2s, background .2s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn--primary {
+      background: var(--orange);
+      color: var(--white);
+      box-shadow: 0 4px 24px rgba(26,107,255,.35);
+    }
+    .btn--primary:hover { background: var(--orange2); box-shadow: 0 8px 32px rgba(26,107,255,.5); }
+    .btn--wpp {
+      background: var(--green);
+      color: var(--white);
+      box-shadow: 0 4px 24px rgba(37,211,102,.3);
+    }
+    .btn--wpp:hover { background: #1ebe5a; box-shadow: 0 8px 32px rgba(37,211,102,.45); }
+    .btn--outline {
+      background: transparent;
+      color: var(--white);
+      border: 1.5px solid var(--border);
+    }
+    .btn--outline:hover { border-color: var(--orange); color: var(--orange); }
+
+    /* ── Noise overlay ────────────────────────────────────────────── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9999;
+      opacity: .025;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-size: 256px;
+    }
+
+    /* ── Nav ─────────────────────────────────────────────────────── */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 0 24px;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background .3s, backdrop-filter .3s, border-color .3s;
+      border-bottom: 1px solid transparent;
+    }
+    .nav.scrolled {
+      background: rgba(10,10,10,.92);
+      backdrop-filter: blur(16px);
+      border-color: var(--border);
+    }
+    .nav__logo {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: -.01em;
+      text-transform: uppercase;
+    }
+    .nav__logo span { color: var(--orange); }
+    .nav__links { display: flex; gap: 32px; }
+    .nav__links a {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--gray);
+      transition: color .2s;
+    }
+    .nav__links a:hover { color: var(--white); }
+    .nav__cta { display: flex; gap: 12px; align-items: center; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); transition: .3s; }
+
+    /* ── Hero ────────────────────────────────────────────────────── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding-bottom: 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero__bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 60% 40%, rgba(26,107,255,.12) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 80% at 10% 80%, rgba(26,107,255,.06) 0%, transparent 60%),
+        linear-gradient(180deg, var(--black) 0%, #0d0d0d 100%);
+    }
+    .hero__grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(26,107,255,.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(26,107,255,.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+      mask-image: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,.6) 30%, rgba(0,0,0,.6) 70%, transparent 100%);
+    }
+    .hero__badge {
+      position: absolute;
+      top: 120px; right: 48px;
+      width: 120px; height: 120px;
+      border-radius: 50%;
+      border: 1.5px solid var(--orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--orange);
+      animation: spin 20s linear infinite;
+    }
+    .hero__badge-inner { font-size: 22px; font-weight: 900; display: block; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .hero__content { position: relative; z-index: 1; }
+    .hero__eyebrow {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .hero__eyebrow::before { content: ''; display: block; width: 32px; height: 1px; background: var(--orange); }
+    h1.hero__title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(56px, 9vw, 112px);
+      font-weight: 900;
+      line-height: .92;
+      text-transform: uppercase;
+      letter-spacing: -.02em;
+      margin-bottom: 24px;
+    }
+    h1.hero__title em { color: var(--orange); font-style: normal; }
+    .hero__sub {
+      font-size: 18px;
+      font-weight: 300;
+      color: rgba(255,255,255,.75);
+      max-width: 520px;
+      margin-bottom: 40px;
+      line-height: 1.7;
+    }
+    .hero__actions { display: flex; gap: 16px; flex-wrap: wrap; }
+    .hero__stats {
+      position: relative; z-index: 1;
+      display: flex;
+      gap: 0;
+      margin-top: 72px;
+      border-top: 1px solid var(--border);
+      padding-top: 32px;
+    }
+    .hero__stat {
+      flex: 1;
+      padding-right: 32px;
+    }
+    .hero__stat + .hero__stat {
+      padding-left: 32px;
+      border-left: 1px solid var(--border);
+    }
+    .hero__stat-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 48px;
+      font-weight: 900;
+      line-height: 1;
+      color: var(--orange);
+    }
+    .hero__stat-label {
+      font-size: 13px;
+      color: var(--gray);
+      margin-top: 4px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      font-weight: 500;
+    }
+    .scroll-hint {
+      position: absolute;
+      bottom: 32px; left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      font-size: 10px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--gray);
+    }
+    .scroll-hint::after {
+      content: '';
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, var(--orange), transparent);
+      animation: scrollDown 1.8s ease-in-out infinite;
+    }
+    @keyframes scrollDown { 0%,100% { opacity: 0; transform: scaleY(.5); transform-origin: top; } 50% { opacity: 1; transform: scaleY(1); } }
+
+    /* ── About ───────────────────────────────────────────────────── */
+    .about__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .about__visual {
+      position: relative;
+    }
+    .about__img-box {
+      width: 100%;
+      aspect-ratio: 4/5;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .about__img-placeholder {
+      text-align: center;
+      color: var(--gray);
+    }
+    .about__img-placeholder svg { opacity: .3; margin: 0 auto 12px; }
+    .about__img-placeholder p { font-size: 13px; }
+    .about__accent {
+      position: absolute;
+      bottom: -24px; right: -24px;
+      width: 160px; height: 160px;
+      border-radius: 50%;
+      border: 1px solid rgba(26,107,255,.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0d1a3a;
+      text-align: center;
+    }
+    .about__accent strong {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 40px;
+      font-weight: 900;
+      color: var(--orange);
+      display: block;
+      line-height: 1;
+    }
+    .about__accent span { font-size: 11px; color: var(--gray); text-transform: uppercase; letter-spacing: .08em; }
+    .about__values {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 40px;
+    }
+    .value-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      transition: border-color .2s;
+    }
+    .value-card:hover { border-color: var(--orange); }
+    .value-card__icon {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+    .value-card__title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      margin-bottom: 4px;
+    }
+    .value-card__text { font-size: 13px; color: var(--gray); line-height: 1.5; }
+
+    /* ── Services ────────────────────────────────────────────────── */
+    .services__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      margin-top: 60px;
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .service-card {
+      background: var(--card);
+      padding: 40px 32px;
+      transition: background .25s;
+      cursor: default;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 0;
+      background: var(--orange);
+      transition: height .3s ease;
+    }
+    .service-card:hover { background: #111b2e; }
+    .service-card:hover::before { height: 100%; }
+    .service-card__num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      color: var(--orange);
+      margin-bottom: 20px;
+    }
+    .service-card__icon { font-size: 36px; margin-bottom: 16px; }
+    .service-card__title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .02em;
+      margin-bottom: 10px;
+      line-height: 1.1;
+    }
+    .service-card__desc { font-size: 14px; color: var(--gray); line-height: 1.6; }
+    .service-card__tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 16px;
+    }
+    .service-tag {
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      color: var(--gray);
+    }
+
+    /* ── Why Us ──────────────────────────────────────────────────── */
+    .why__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 60px;
+    }
+    .why-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px;
+      transition: border-color .25s, transform .25s;
+    }
+    .why-card:hover { border-color: var(--orange); transform: translateY(-4px); }
+    .why-card--featured {
+      grid-column: span 2;
+      background: linear-gradient(135deg, #001233 0%, #000c1f 100%);
+      border-color: rgba(26,107,255,.3);
+      display: flex;
+      gap: 48px;
+      align-items: center;
+    }
+    .why-card__icon { font-size: 48px; margin-bottom: 16px; }
+    .why-card__title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .why-card__text { font-size: 15px; color: var(--gray); line-height: 1.6; }
+    .why-card__big {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 80px;
+      font-weight: 900;
+      color: var(--orange);
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    /* ── Reviews ─────────────────────────────────────────────────── */
+    .reviews__header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 48px; }
+    .reviews__rating {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .reviews__score {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 72px;
+      font-weight: 900;
+      line-height: 1;
+      color: var(--orange);
+    }
+    .reviews__stars { font-size: 22px; color: #ffc107; letter-spacing: 2px; }
+    .reviews__count { font-size: 13px; color: var(--gray); margin-top: 4px; }
+    .reviews__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .review-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px;
+      transition: border-color .2s;
+    }
+    .review-card:hover { border-color: rgba(26,107,255,.3); }
+    .review-card__stars { color: #ffc107; font-size: 14px; margin-bottom: 16px; }
+    .review-card__text { font-size: 14px; color: rgba(255,255,255,.75); line-height: 1.7; font-style: italic; margin-bottom: 20px; }
+    .review-card__author { display: flex; align-items: center; gap: 12px; }
+    .review-card__avatar {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--orange), #1a50cc);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .review-card__name { font-weight: 600; font-size: 14px; }
+    .review-card__date { font-size: 12px; color: var(--gray); }
+
+    /* ── Gallery ─────────────────────────────────────────────────── */
+    .gallery__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: auto auto;
+      gap: 8px;
+      margin-top: 48px;
+    }
+    .gallery__item {
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid var(--border);
+      aspect-ratio: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      transition: transform .25s;
+    }
+    .gallery__item:hover { transform: scale(1.02); }
+    .gallery__item--wide { grid-column: span 2; aspect-ratio: 2/1; }
+    .gallery__item--tall { grid-row: span 2; aspect-ratio: .5; }
+    .gallery__label {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 20px;
+      background: linear-gradient(to top, rgba(0,0,0,.85), transparent);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+    .gallery__placeholder {
+      text-align: center;
+      color: rgba(255,255,255,.2);
+      font-size: 12px;
+    }
+    .gallery__placeholder svg { margin: 0 auto 8px; }
+
+    /* ── FAQ ─────────────────────────────────────────────────────── */
+    .faq__list { margin-top: 48px; max-width: 760px; }
+    .faq__item {
+      border-bottom: 1px solid var(--border);
+    }
+    .faq__question {
+      width: 100%;
+      background: none;
+      border: none;
+      color: var(--white);
+      text-align: left;
+      padding: 24px 0;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .03em;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      transition: color .2s;
+    }
+    .faq__question:hover { color: var(--orange); }
+    .faq__icon {
+      flex-shrink: 0;
+      width: 24px; height: 24px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      transition: transform .3s, border-color .3s, color .3s;
+      color: var(--gray);
+    }
+    .faq__item.open .faq__icon {
+      transform: rotate(45deg);
+      border-color: var(--orange);
+      color: var(--orange);
+    }
+    .faq__answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease, padding .35s ease;
+    }
+    .faq__answer p {
+      padding-bottom: 24px;
+      font-size: 15px;
+      color: var(--gray);
+      line-height: 1.7;
+    }
+    .faq__item.open .faq__answer { max-height: 300px; }
+
+    /* ── CTA ─────────────────────────────────────────────────────── */
+    .cta-section {
+      padding: 120px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 70% at 50% 50%, rgba(26,107,255,.1) 0%, transparent 70%);
+    }
+    .cta__title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(40px, 7vw, 80px);
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: .95;
+      margin-bottom: 24px;
+      position: relative;
+    }
+    .cta__title span { color: var(--orange); }
+    .cta__sub {
+      font-size: 18px;
+      color: var(--gray);
+      margin-bottom: 48px;
+      position: relative;
+    }
+    .cta__actions { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; position: relative; }
+    .cta__divider {
+      margin: 40px auto;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      max-width: 320px;
+      color: var(--gray);
+      font-size: 13px;
+      position: relative;
+    }
+    .cta__divider::before, .cta__divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+    .cta__info {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .cta__info-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: rgba(255,255,255,.6);
+    }
+    .cta__info-item svg { opacity: .5; }
+
+    /* ── Footer ──────────────────────────────────────────────────── */
+    footer {
+      background: var(--dark);
+      border-top: 1px solid var(--border);
+      padding: 64px 0 32px;
+    }
+    .footer__grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer__logo {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 32px;
+      font-weight: 900;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .footer__logo span { color: var(--orange); }
+    .footer__tagline { font-size: 14px; color: var(--gray); line-height: 1.6; margin-bottom: 24px; }
+    .footer__col-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 20px;
+    }
+    .footer__col ul { display: flex; flex-direction: column; gap: 10px; }
+    .footer__col li { font-size: 14px; color: var(--gray); }
+    .footer__col a { font-size: 14px; color: var(--gray); transition: color .2s; }
+    .footer__col a:hover { color: var(--white); }
+    .footer__bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--gray);
+    }
+    .footer__social { display: flex; gap: 12px; }
+    .footer__social a {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: var(--gray);
+      transition: border-color .2s, color .2s;
+    }
+    .footer__social a:hover { border-color: var(--orange); color: var(--orange); }
+
+    /* ── Floating WPP ────────────────────────────────────────────── */
+    .float-wpp {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      z-index: 900;
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      background: var(--green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 24px rgba(37,211,102,.4);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .float-wpp:hover { transform: scale(1.1); box-shadow: 0 8px 32px rgba(37,211,102,.55); }
+    .float-wpp svg { width: 28px; height: 28px; fill: white; }
+
+    /* ── Animations ──────────────────────────────────────────────── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── Mobile nav ──────────────────────────────────────────────── */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(10,10,10,.97);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 32px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      color: var(--white);
+      transition: color .2s;
+    }
+    .mobile-menu a:hover { color: var(--orange); }
+    .mobile-close {
+      position: absolute;
+      top: 24px; right: 24px;
+      background: none;
+      border: none;
+      color: var(--white);
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    /* ── Responsive ──────────────────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .services__grid { grid-template-columns: repeat(2, 1fr); }
+      .footer__grid { grid-template-columns: 1fr 1fr; }
+      .gallery__grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery__item--wide { grid-column: span 2; }
+      .gallery__item--tall { grid-row: span 1; aspect-ratio: 1; }
+    }
+    @media (max-width: 768px) {
+      .nav__links, .nav__cta { display: none; }
+      .hamburger { display: flex; }
+      .about__grid { grid-template-columns: 1fr; gap: 40px; }
+      .why__grid { grid-template-columns: 1fr; }
+      .why-card--featured { grid-column: span 1; flex-direction: column; gap: 24px; }
+      .why-card__big { font-size: 56px; }
+      .reviews__header { flex-direction: column; align-items: flex-start; gap: 16px; }
+      .reviews__grid { grid-template-columns: 1fr; }
+      .services__grid { grid-template-columns: 1fr; }
+      .gallery__grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery__item--wide { grid-column: span 2; }
+      .footer__grid { grid-template-columns: 1fr; gap: 32px; }
+      .footer__bottom { flex-direction: column; gap: 16px; text-align: center; }
+      .hero__badge { display: none; }
+      .hero__stats { flex-direction: column; gap: 24px; }
+      .hero__stat + .hero__stat { border-left: none; padding-left: 0; border-top: 1px solid var(--border); padding-top: 24px; }
+      .about__values { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Navigation ──────────────────────────────────────────────────── -->
+<nav class="nav" id="nav">
+  <a href="#" class="nav__logo">Moto<span>fly</span></a>
+  <div class="nav__links">
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contato">Contato</a>
+  </div>
+  <div class="nav__cta">
+    <a href="https://wa.me/5511999999999?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20orçamento." class="btn btn--wpp">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.857L0 24l6.335-1.533A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.493-5.187-1.357l-.371-.22-3.863.936.975-3.779-.242-.388A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+  <div class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">✕</button>
+  <a href="#sobre" onclick="toggleMenu()">Sobre</a>
+  <a href="#servicos" onclick="toggleMenu()">Serviços</a>
+  <a href="#avaliacoes" onclick="toggleMenu()">Avaliações</a>
+  <a href="#faq" onclick="toggleMenu()">FAQ</a>
+  <a href="#contato" onclick="toggleMenu()">Contato</a>
+  <a href="https://wa.me/5511999999999" class="btn btn--wpp" style="margin-top:16px">WhatsApp</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────── -->
+<section class="hero" id="inicio">
+  <div class="hero__bg"></div>
+  <div class="hero__grid"></div>
+
+  <div class="hero__badge">
+    <span>
+      <b class="hero__badge-inner">★<br>4.9</b>
+      Google<br>Reviews
+    </span>
+  </div>
+
+  <div class="container hero__content">
+    <div class="hero__eyebrow">Guarulhos · Parque das Nações · Desde 2000</div>
+    <!-- H1 principal SEO -->
+    <h1 class="hero__title">
+      Sua moto<br>
+      merece o<br>
+      <em>melhor.</em>
+    </h1>
+    <p class="hero__sub">
+      Oficina mecânica especializada em motos em Guarulhos. Mecânicos experientes, peças originais e serviço de qualidade — com preço justo.
+    </p>
+    <div class="hero__actions">
+      <a href="https://wa.me/5511999999999?text=Olá!%20Quero%20agendar%20um%20serviço." class="btn btn--wpp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.857L0 24l6.335-1.533A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.493-5.187-1.357l-.371-.22-3.863.936.975-3.779-.242-.388A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Falar no WhatsApp
+      </a>
+      <a href="#servicos" class="btn btn--outline">Ver serviços</a>
+    </div>
+
+    <div class="hero__stats">
+      <div class="hero__stat">
+        <div class="hero__stat-num">4.9★</div>
+        <div class="hero__stat-label">Avaliação Google</div>
+      </div>
+      <div class="hero__stat">
+        <div class="hero__stat-num">25+</div>
+        <div class="hero__stat-label">Anos de experiência</div>
+      </div>
+      <div class="hero__stat">
+        <div class="hero__stat-num">100%</div>
+        <div class="hero__stat-label">Satisfação garantida</div>
+      </div>
+    </div>
+  </div>
+
+
+</section>
+
+<!-- ── Sobre ──────────────────────────────────────────────────────────── -->
+<section class="section" id="sobre">
+  <div class="container">
+    <div class="about__grid">
+      <div class="about__visual fade-up">
+        <div class="about__img-box">
+          <div class="about__img-placeholder">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <p>Adicione aqui uma foto<br>da oficina ou equipe</p>
+          </div>
+        </div>
+        <div class="about__accent">
+          <strong>25+</strong>
+          <span>Anos no mercado</span>
+        </div>
+      </div>
+
+      <div class="fade-up" style="transition-delay:.15s">
+        <span class="tag">Sobre a Motofly</span>
+        <!-- H2 SEO -->
+        <h2 class="section-title">Paixão por<br><span>motos.</span><br>Compromisso<br>com você.</h2>
+        <p class="section-sub">
+          Localizada no coração do Parque das Nações, em Guarulhos, a Motofly nasceu da paixão de motociclistas para motociclistas. Nossa missão é simples: oferecer o serviço que sua moto precisa com honestidade, agilidade e preço justo.
+        </p>
+        <p style="color:var(--gray);font-size:15px;margin-top:16px;line-height:1.7">
+          Atendemos todas as marcas e modelos — de motos populares a grandes cilindradas — com mecânicos especializados e peças de qualidade. Não importa se você precisa de uma troca de óleo ou de uma revisão completa: aqui sua moto está em boas mãos.
+        </p>
+
+        <div class="about__values">
+          <div class="value-card">
+            <div class="value-card__icon">🎯</div>
+            <div class="value-card__title">Missão</div>
+            <div class="value-card__text">Cuidar da sua moto como se fosse a nossa, garantindo segurança e desempenho.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-card__icon">💎</div>
+            <div class="value-card__title">Valores</div>
+            <div class="value-card__text">Honestidade, transparência e qualidade em cada serviço realizado.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-card__icon">⚡</div>
+            <div class="value-card__title">Agilidade</div>
+            <div class="value-card__text">Diagnóstico rápido e prazo cumprido para você voltar para a estrada.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-card__icon">🔧</div>
+            <div class="value-card__title">Especialização</div>
+            <div class="value-card__text">Mecânicos treinados e atualizados em todas as marcas do mercado.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Serviços ─────────────────────────────────────────────────────── -->
+<section class="section section--alt" id="servicos">
+  <div class="container">
+    <div class="fade-up">
+      <span class="tag">O que fazemos</span>
+      <!-- H2 SEO -->
+      <h2 class="section-title">Serviços<br><span>completos</span><br>para sua moto</h2>
+      <p class="section-sub">Tudo o que sua moto precisa em um só lugar, com garantia de serviço e peças de qualidade.</p>
+    </div>
+
+    <div class="services__grid fade-up" style="transition-delay:.1s">
+      <div class="service-card">
+        <div class="service-card__num">01</div>
+        <div class="service-card__icon">🔩</div>
+        <!-- H3 SEO -->
+        <h3 class="service-card__title">Mecânica Geral</h3>
+        <p class="service-card__desc">Diagnóstico completo, revisão de motor, embreagem, corrente, câmbio e todos os sistemas mecânicos da sua motocicleta.</p>
+        <div class="service-card__tags">
+          <span class="service-tag">Motor</span>
+          <span class="service-tag">Câmbio</span>
+          <span class="service-tag">Embreagem</span>
+          <span class="service-tag">Corrente</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__num">02</div>
+        <div class="service-card__icon">🛢️</div>
+        <h3 class="service-card__title">Troca de Óleo</h3>
+        <p class="service-card__desc">Troca de óleo e filtros com produtos de primeira linha. Mantemos o motor da sua moto protegido e funcionando com eficiência máxima.</p>
+        <div class="service-card__tags">
+          <span class="service-tag">Óleo Mineral</span>
+          <span class="service-tag">Semissintético</span>
+          <span class="service-tag">Sintético</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__num">03</div>
+        <div class="service-card__icon">🛞</div>
+        <h3 class="service-card__title">Pneus e Freios</h3>
+        <p class="service-card__desc">Substituição e balanceamento de pneus, revisão e troca de pastilhas, discos e fluido de freio para total segurança na pilotagem.</p>
+        <div class="service-card__tags">
+          <span class="service-tag">Pneus</span>
+          <span class="service-tag">Pastilhas</span>
+          <span class="service-tag">Discos</span>
+          <span class="service-tag">Fluido</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__num">04</div>
+        <div class="service-card__icon">⚡</div>
+        <h3 class="service-card__title">Sistema Elétrico</h3>
+        <p class="service-card__desc">Revisão e reparo de toda a parte elétrica: bateria, faróis, setas, painel, chicote elétrico e instalação de acessórios.</p>
+        <div class="service-card__tags">
+          <span class="service-tag">Bateria</span>
+          <span class="service-tag">Faróis</span>
+          <span class="service-tag">Painel</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__num">05</div>
+        <div class="service-card__icon">📦</div>
+        <h3 class="service-card__title">Peças e Acessórios</h3>
+        <p class="service-card__desc">Amplo estoque de peças originais e de linha para todas as marcas e modelos. Encontre o que precisa sem sair da oficina.</p>
+        <div class="service-card__tags">
+          <span class="service-tag">Honda</span>
+          <span class="service-tag">Yamaha</span>
+          <span class="service-tag">Suzuki</span>
+          <span class="service-tag">Kawasaki</span>
+        </div>
+      </div>
+
+
+      <div class="service-card">
+        <div class="service-card__num">07</div>
+        <div class="service-card__icon">🏍️</div>
+        <h3 class="service-card__title">Venda de Motos</h3>
+        <p class="service-card__desc">Compra e venda de motocicletas novas e seminovas. Avaliação transparente, financiamento facilitado e garantia na negociação.</p>
+        <div class="service-card__tags">
+          <span class="service-tag">Novas</span>
+          <span class="service-tag">Usadas</span>
+          <span class="service-tag">Troca</span>
+        </div>
+      </div>
+
+
+      <div class="service-card">
+        <div class="service-card__num">09</div>
+        <div class="service-card__icon">📡</div>
+        <h3 class="service-card__title">Rastreamento</h3>
+        <p class="service-card__desc">Instalação de sistemas de rastreamento para proteger sua motocicleta contra furtos e roubo. Tecnologia de ponta com monitoramento 24h.</p>
+        <div class="service-card__tags">
+          <span class="service-tag">Instalação</span>
+          <span class="service-tag">Monitoramento</span>
+          <span class="service-tag">Anti-furto</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Por Que Escolher ──────────────────────────────────────────────── -->
+<section class="section" id="diferenciais">
+  <div class="container">
+    <div class="fade-up">
+      <span class="tag">Nossos diferenciais</span>
+      <h2 class="section-title">Por que escolher<br>a <span>Motofly?</span></h2>
+      <p class="section-sub">Não somos só uma oficina. Somos parceiros da sua jornada sobre duas rodas.</p>
+    </div>
+
+    <div class="why__grid fade-up" style="transition-delay:.1s">
+      <div class="why-card--featured why-card">
+        <div class="why-card__big">+5K</div>
+        <div>
+          <div class="why-card__icon">🏆</div>
+          <h3 class="why-card__title">Referência no Parque das Nações</h3>
+          <p class="why-card__text">Mais de 5.000 motos atendidas na região de Guarulhos. Somos a escolha de motociclistas que valorizam qualidade, honestidade e preço justo. Nossa reputação foi construída serviço a serviço, cliente a cliente.</p>
+        </div>
+      </div>
+
+      <div class="why-card">
+        <div class="why-card__icon">🔍</div>
+        <h3 class="why-card__title">Diagnóstico Transparente</h3>
+        <p class="why-card__text">Antes de qualquer serviço, fazemos uma avaliação sem compromisso. Você sabe exatamente o que precisa e quanto vai custar — sem surpresas.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-card__icon">⚙️</div>
+        <h3 class="why-card__title">Mecânicos Especializados</h3>
+        <p class="why-card__text">Nossa equipe é formada por mecânicos experientes e atualizados, capacitados para atender todas as marcas e modelos do mercado.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-card__icon">💰</div>
+        <h3 class="why-card__title">Preço Justo, Sempre</h3>
+        <p class="why-card__text">Qualidade não precisa custar caro. Aqui você tem serviço de primeira com valores acessíveis e condições de pagamento facilitadas.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-card__icon">⏱️</div>
+        <h3 class="why-card__title">Rapidez no Atendimento</h3>
+        <p class="why-card__text">Valorizamos o seu tempo. Serviços realizados com agilidade e sem abrir mão da qualidade — para você voltar para a estrada o quanto antes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Avaliações ─────────────────────────────────────────────────────── -->
+<section class="section section--alt" id="avaliacoes">
+  <div class="container">
+    <div class="reviews__header fade-up">
+      <div>
+        <span class="tag">O que dizem nossos clientes</span>
+        <h2 class="section-title">Avaliações<br><span>reais.</span></h2>
+      </div>
+      <div class="reviews__rating">
+        <div class="reviews__score">4.9</div>
+        <div>
+          <div class="reviews__stars">★★★★★</div>
+          <div class="reviews__count">+100 avaliações no Google</div>
+          <div style="margin-top:8px">
+            <a href="https://www.google.com/maps/place/Motofly/@-23.4400782,-46.4076457" target="_blank" class="btn btn--outline" style="font-size:12px;padding:8px 16px">Ver no Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews__grid fade-up" style="transition-delay:.1s">
+      <div class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__text">"Fui pela primeira vez indicado por um amigo e me surpreendi muito. Atendimento excelente, mecânicos super atenciosos e o serviço ficou impecável. Com certeza voltarei sempre!"</p>
+        <div class="review-card__author">
+          <div class="review-card__avatar">RS</div>
+          <div>
+            <div class="review-card__name">Rafael S.</div>
+            <div class="review-card__date">Há 2 semanas</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__text">"Minha moto estava com problema elétrico que outras oficinas não conseguiam resolver. Na Motofly identificaram e consertaram tudo rapidinho. Muito competentes!"</p>
+        <div class="review-card__author">
+          <div class="review-card__avatar">AM</div>
+          <div>
+            <div class="review-card__name">Ana M.</div>
+            <div class="review-card__date">Há 1 mês</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__text">"Preço honesto, sem enrolar. Me explicaram tudo o que precisava ser feito antes de começar. Oficina organizada e equipe muito profissional. Recomendo demais!"</p>
+        <div class="review-card__author">
+          <div class="review-card__avatar">LC</div>
+          <div>
+            <div class="review-card__name">Lucas C.</div>
+            <div class="review-card__date">Há 3 semanas</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__text">"Trouxe minha Lander para revisão completa. Serviço de altíssima qualidade, entrega no prazo combinado e com nota fiscal. Estrutura excelente, equipe capacitada!"</p>
+        <div class="review-card__author">
+          <div class="review-card__avatar">FP</div>
+          <div>
+            <div class="review-card__name">Felipe P.</div>
+            <div class="review-card__date">Há 1 semana</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__text">"Levei minha moto para uma revisão completa e fiquei impressionado com o capricho no serviço. Atendimento humanizado e preço muito justo."</p>
+        <div class="review-card__author">
+          <div class="review-card__avatar">MB</div>
+          <div>
+            <div class="review-card__name">Marcos B.</div>
+            <div class="review-card__date">Há 2 meses</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__text">"Comprei uma moto usada aqui e o processo foi transparente do início ao fim. Me mostraram tudo sobre a moto, sem pressão. Saí super satisfeita com a aquisição!"</p>
+        <div class="review-card__author">
+          <div class="review-card__avatar">CP</div>
+          <div>
+            <div class="review-card__name">Carla P.</div>
+            <div class="review-card__date">Há 5 semanas</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Galeria ─────────────────────────────────────────────────────────── -->
+<section class="section" id="galeria">
+  <div class="container">
+    <div class="fade-up">
+      <span class="tag">Nosso espaço</span>
+      <h2 class="section-title">A Motofly<br>por <span>dentro</span></h2>
+      <p class="section-sub">Estrutura completa para oferecer o melhor serviço para sua moto.</p>
+    </div>
+
+    <div class="gallery__grid fade-up" style="transition-delay:.1s">
+      <div class="gallery__item gallery__item--wide">
+        <div class="gallery__placeholder">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <p>Foto da fachada / oficina</p>
+        </div>
+        <div class="gallery__label">Nossa Oficina</div>
+      </div>
+      <div class="gallery__item">
+        <div class="gallery__placeholder">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <p>Mecânica</p>
+        </div>
+        <div class="gallery__label">Mecânicos em Ação</div>
+      </div>
+      <div class="gallery__item">
+        <div class="gallery__placeholder">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <p>Peças</p>
+        </div>
+        <div class="gallery__label">Estoque de Peças</div>
+      </div>
+      <div class="gallery__item">
+        <div class="gallery__placeholder">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <p>Motos</p>
+        </div>
+        <div class="gallery__label">Motos à Venda</div>
+      </div>
+
+      <div class="gallery__item gallery__item--wide">
+        <div class="gallery__placeholder">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <p>Equipe / Clientes</p>
+        </div>
+        <div class="gallery__label">Nossa Equipe</div>
+      </div>
+    </div>
+
+    <p style="margin-top:20px;font-size:13px;color:var(--gray);text-align:center">
+      💡 <em>Substitua os placeholders pelas fotos reais disponíveis no Google Maps da Motofly</em>
+    </p>
+  </div>
+</section>
+
+<!-- ── FAQ ───────────────────────────────────────────────────────────── -->
+<section class="section section--alt" id="faq">
+  <div class="container">
+    <div class="fade-up">
+      <span class="tag">Dúvidas frequentes</span>
+      <h2 class="section-title">Perguntas<br><span>frequentes</span></h2>
+    </div>
+
+    <div class="faq__list fade-up" style="transition-delay:.1s">
+      <div class="faq__item">
+        <button class="faq__question" onclick="toggleFaq(this)">
+          Quais marcas e modelos de moto vocês atendem?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Atendemos todas as marcas do mercado: Honda, Yamaha, Suzuki, Kawasaki, BMW, Triumph, Royal Enfield e muito mais. Trabalhamos com motos populares, scooters, naked, trail, touring e grandes cilindradas.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__question" onclick="toggleFaq(this)">
+          Vocês fazem orçamento sem compromisso?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Sim! Fazemos uma avaliação completa da sua moto sem cobrar nada por isso. Você recebe o orçamento detalhado e só decide se quer prosseguir com o serviço. Transparência total.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__question" onclick="toggleFaq(this)">
+          Qual o horário de funcionamento?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Funcionamos de segunda a sexta das 08h às 18h e aos sábados das 08h às 14h. Para urgências, entre em contato pelo WhatsApp.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__question" onclick="toggleFaq(this)">
+          Preciso agendar ou posso chegar direto?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Pode chegar à vontade! Mas para garantir atendimento mais ágil e sem espera, recomendamos agendar pelo WhatsApp. É rápido e fácil.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__question" onclick="toggleFaq(this)">
+          Vocês vendem peças para quem quer fazer o serviço em casa?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Sim, temos loja de peças com amplo estoque para todas as marcas e modelos. Você pode comprar as peças separadamente, sem precisar fazer o serviço conosco.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__question" onclick="toggleFaq(this)">
+          Vocês atendem motos de todas as cilindradas?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Sim! Atendemos desde motos 50cc até grandes cilindradas como 1200cc. Nossa equipe é treinada para trabalhar com todos os tipos e marcas de motocicletas do mercado.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__question" onclick="toggleFaq(this)">
+          Os serviços têm garantia?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Sim! Todos os serviços realizados na Motofly possuem garantia. As peças também têm garantia do fabricante. Trabalhamos com qualidade e confiança em tudo o que fazemos.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__question" onclick="toggleFaq(this)">
+          Quais as formas de pagamento aceitas?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Aceitamos dinheiro, PIX, cartão de débito e crédito. Para compra de motos, também trabalhamos com financiamento facilitado.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__question" onclick="toggleFaq(this)">
+          Vocês têm estacionamento?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Sim, temos espaço para deixar sua moto com segurança enquanto o serviço é realizado. Nossa estrutura é completa para receber você e seu veículo com conforto.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__question" onclick="toggleFaq(this)">
+          Onde fica a Motofly em Guarulhos?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Estamos na Estr. Pres. Juscelino K. de Oliveira, 4515 – Parque das Nações, Guarulhos – SP, 07252-000. Fácil acesso pela Estrada Juscelino, próximo à região dos Pimentas. Clique no mapa no rodapé para ver a rota.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA Final ──────────────────────────────────────────────────────── -->
+<section class="cta-section" id="contato">
+  <div class="container">
+    <div class="fade-up">
+      <span class="tag">Pronto para começar?</span>
+      <div class="cta__title">
+        Sua moto está<br><span>esperando.</span>
+      </div>
+      <p class="cta__sub">Fale conosco agora mesmo e agende seu serviço. Atendimento rápido e sem compromisso.</p>
+
+      <div class="cta__actions">
+        <a href="https://wa.me/5511999999999?text=Olá!%20Quero%20agendar%20um%20serviço%20na%20Motofly." class="btn btn--wpp" style="font-size:16px;padding:18px 36px">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.857L0 24l6.335-1.533A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.493-5.187-1.357l-.371-.22-3.863.936.975-3.779-.242-.388A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          Falar no WhatsApp Agora
+        </a>
+        <a href="https://www.google.com/maps/place/Motofly/@-23.4400782,-46.4076457" target="_blank" class="btn btn--outline" style="padding:18px 36px">
+          📍 Como Chegar
+        </a>
+      </div>
+
+      <div class="cta__divider">ou</div>
+
+      <div class="cta__info">
+        <div class="cta__info-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Estr. Pres. Juscelino K. de Oliveira, 4515 – Parque das Nações, Guarulhos/SP
+        </div>
+        <div class="cta__info-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Seg–Sex: 08h–18h · Sáb: 08h–14h
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ────────────────────────────────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__logo">Moto<span>fly</span></div>
+        <p class="footer__tagline">Oficina mecânica especializada em motos em Guarulhos. Mecânica, peças e venda de motos — tudo em um único lugar.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Facebook">👥</a>
+          <a href="https://wa.me/5511999999999" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__col-title">Serviços</div>
+        <ul>
+          <li>Mecânica Geral</li>
+          <li>Troca de Óleo</li>
+          <li>Pneus e Freios</li>
+          <li>Sistema Elétrico</li>
+          <li>Peças e Acessórios</li>
+                            </ul>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__col-title">Informações</div>
+        <ul>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#avaliacoes">Avaliações</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="https://www.google.com/maps/place/Motofly/@-23.4400782,-46.4076457" target="_blank">Ver no Maps</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__col-title">Contato</div>
+        <ul>
+          <li>📍 Estr. Pres. Juscelino K. de Oliveira, 4515</li>
+          <li>Parque das Nações</li>
+          <li>Guarulhos – SP, 07252-000</li>
+          <li style="margin-top:8px">🕐 Seg–Sex: 08h–18h</li>
+          <li>🕐 Sáb: 08h–14h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2025 Motofly. Todos os direitos reservados.</span>
+      <span>Officina de Motos em Guarulhos/SP</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/5511999999999?text=Olá!%20Vim%20pelo%20site%20da%20Motofly." class="float-wpp" aria-label="WhatsApp" target="_blank">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.857L0 24l6.335-1.533A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.493-5.187-1.357l-.371-.22-3.863.936.975-3.779-.242-.388A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+</a>
+
+<script>
+  /* Nav scroll */
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  /* Mobile menu */
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  /* FAQ */
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq__item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq__item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  /* Fade-up on scroll */
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
